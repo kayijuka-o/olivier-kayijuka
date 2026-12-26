@@ -1,28 +1,442 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Olivier Kayijuka | Home</title>
-  <link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Olivier KAYIJUKA is an aspiring Software Engineer from Rwanda interested in software development, embedded systems and technology.">
+
+    <meta name="author" content="Olivier KAYIJUKA">
+
+    <title>Olivier KAYIJUKA | Software Engineer</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="icon" href="images/favicon.ico">
+
+    <script src="js/main.js" defer></script>
 </head>
+
 <body>
 
-<nav class="nav">
-  <h2>O.K</h2>
-  <ul>
-    <li><a href="index.html">Home</a></li>
-    <li><a href="about.html">About</a></li>
-    <li><a href="contact.html">Contact</a></li>
-  </ul>
-</nav>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="#home" class="logo">OK<span>.</span></a>
 
-<header class="hero">
-  <img src="images/profile.jpg" alt="Olivier Kayijuka">
-  <h1>Olivier <span>KAYIJUKA</span></h1>
-  <p class="tagline">Computer Systems & Architecture Student</p>
-  <p class="tagline">Web Development • Embedded Systems • Networking • SolidWorks</p>
-</header>
+        <button class="menu-toggle" id="menu-toggle"
+            aria-label="Toggle navigation" aria-expanded="false">
+            ☰
+        </button>
+
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#interests">Interests</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+
+    <!-- Hero Section -->
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <p class="eyebrow">
+                    SOFTWARE ENGINEERING · RWANDA
+                </p>
+
+                <h1>
+                    Hello, I'm <span>Olivier KAYIJUKA.</span>
+                </h1>
+
+                <h2>
+                    Aspiring Software Engineer
+                </h2>
+
+                <p class="hero-description">
+                    I am a young technology enthusiast from Rwanda
+                    interested in building practical software solutions
+                    and exploring how technology can solve real-world problems.
+                    My interests include software engineering, embedded systems
+                    and emerging technologies.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#projects" class="btn btn-primary">
+                        Explore My Work →
+                    </a>
+
+                    <a href="assets/Olivier-Kayijuka-CV.pdf"
+                       class="btn btn-outline"
+                       target="_blank"
+                       rel="noopener">
+                        View My CV ↗
+                    </a>
+
+                    <a href="assets/Olivier-Kayijuka-CV.pdf"
+                       class="cv-download"
+                       download>
+                        Download CV ↓
+                    </a>
+
+                </div>
+
+                <div class="social-links">
+
+                    <a href="https://github.com/kayijuka-o"
+                       target="_blank" rel="noopener">GitHub ↗</a>
+
+                    <a href="https://www.linkedin.com/in/olivier-kayijuka/"
+                       target="_blank" rel="noopener">LinkedIn ↗</a>
+
+                    <a href="mailto:olivierkayijuka727@gmail.com">
+                        Email ↗
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="hero-decoration">
+                <span>01</span>
+                <div></div>
+                <p>BUILDING THE FUTURE</p>
+            </div>
+
+        </section>
+
+
+        <!-- About Section -->
+        <section class="section" id="about">
+
+            <div class="section-heading">
+                <span>01 / ABOUT</span>
+                <h2>A little about me.</h2>
+            </div>
+
+            <div class="about-content">
+
+                <div>
+                    <p>
+                        My name is Olivier KAYIJUKA, a recent secondary
+                        school graduate from Rwanda with a background in
+                        Computer Systems and Architecture.
+                    </p>
+
+                    <p>
+                        I am interested in Software Engineering because
+                        I enjoy understanding how technology works and
+                        using programming to develop useful solutions.
+                    </p>
+
+                    <p>
+                        Beyond programming, I enjoy exploring electronics,
+                        embedded systems and the relationship between
+                        hardware and software.
+                    </p>
+
+                    <p>
+                        I believe that technology and education can create
+                        opportunities and contribute to the development
+                        of my country.
+                    </p>
+                </div>
+
+                <div class="about-facts">
+
+                    <div>
+                        <span>01</span>
+                        <p>Based in Kigali, Rwanda</p>
+                    </div>
+
+                    <div>
+                        <span>02</span>
+                        <p>Software Engineering</p>
+                    </div>
+
+                    <div>
+                        <span>03</span>
+                        <p>Technology & Innovation</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Interests and Skills -->
+        <section class="section" id="interests">
+
+            <div class="section-heading">
+                <span>02 / INTERESTS & SKILLS</span>
+                <h2>What I am interested in.</h2>
+            </div>
+
+            <div class="interest-grid">
+
+                <article class="interest-card">
+                    <span>01</span>
+                    <h3>Software Engineering</h3>
+                    <p>
+                        Learning to design, develop and maintain
+                        software applications that solve practical problems.
+                    </p>
+                </article>
+
+                <article class="interest-card">
+                    <span>02</span>
+                    <h3>Embedded Systems</h3>
+                    <p>
+                        Exploring microcontrollers, Arduino,
+                        electronics and hardware integration.
+                    </p>
+                </article>
+
+                <article class="interest-card">
+                    <span>03</span>
+                    <h3>Web Technologies</h3>
+                    <p>
+                        Building websites and learning how to create
+                        responsive and accessible interfaces.
+                    </p>
+                </article>
+
+                <article class="interest-card">
+                    <span>04</span>
+                    <h3>Emerging Technologies</h3>
+                    <p>
+                        Exploring artificial intelligence,
+                        automation and new technological developments.
+                    </p>
+                </article>
+
+            </div>
+
+            <div class="skills">
+
+                <h3>Technical Skills</h3>
+
+                <div class="skill-list">
+                    <span>C</span>
+                    <span>C++</span>
+                    <span>Python</span>
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>Arduino</span>
+                    <span>SolidWorks</span>
+                    <span>Computer Systems</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Experience -->
+        <section class="section" id="experience">
+
+            <div class="section-heading">
+                <span>03 / EXPERIENCE</span>
+                <h2>Where I have worked.</h2>
+            </div>
+
+            <div class="experience-item">
+
+                <div class="experience-date">
+                    APRIL 2026
+                </div>
+
+                <div class="experience-details">
+
+                    <h3>IT Intern</h3>
+
+                    <h4>Dione Coaching Center Ltd</h4>
+
+                    <p>
+                        Gained practical experience in computer-related
+                        activities, basic computer maintenance and
+                        troubleshooting. Developed communication,
+                        teamwork and practical IT skills.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Education -->
+        <section class="section" id="education">
+
+            <div class="section-heading">
+                <span>04 / EDUCATION</span>
+                <h2>My academic journey.</h2>
+            </div>
+
+            <div class="education-item">
+
+                <div class="experience-date">
+                    2023 — 2026
+                </div>
+
+                <div class="experience-details">
+
+                    <h3>GS Indangaburezi TSS</h3>
+
+                    <h4>Computer Systems and Architecture</h4>
+
+                    <p>
+                        Completed secondary education with a final
+                        average of 82.16%.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="education-item">
+
+                <div class="experience-date">
+                    NEXT STEP
+                </div>
+
+                <div class="experience-details">
+
+                    <h3>African Leadership University</h3>
+
+                    <h4>Software Engineering</h4>
+
+                    <p>
+                        Preparing to pursue further studies in
+                        Software Engineering.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Leadership -->
+        <section class="section" id="leadership">
+
+            <div class="section-heading">
+                <span>05 / LEADERSHIP</span>
+                <h2>Beyond technology.</h2>
+            </div>
+
+            <div class="interest-grid">
+
+                <article class="interest-card">
+                    <span>01</span>
+                    <h3>English Club Secretary</h3>
+                    <p>
+                        Participated in English Club activities
+                        and developed communication and leadership skills.
+                    </p>
+                </article>
+
+                <article class="interest-card">
+                    <span>02</span>
+                    <h3>Class Monitor</h3>
+                    <p>
+                        Served as class monitor for three years,
+                        supporting coordination and communication.
+                    </p>
+                </article>
+
+                <article class="interest-card">
+                    <span>03</span>
+                    <h3>First Aid Training</h3>
+                    <p>
+                        Completed First Aid training through
+                        Red Cross Rwanda in May 2025.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- Projects -->
+        <section class="section" id="projects">
+
+            <div class="section-heading">
+                <span>06 / PROJECTS</span>
+                <h2>Things I have worked on.</h2>
+            </div>
+
+            <div class="projects-intro">
+                <p>
+                    I am interested in building practical projects
+                    that combine programming, software and technology.
+                    Explore my GitHub to see my work and ongoing learning.
+                </p>
+
+                <a href="https://github.com/kayijuka-o"
+                   target="_blank" rel="noopener"
+                   class="text-link">
+                    Explore my GitHub repositories ↗
+                </a>
+            </div>
+
+            <!-- Add your actual project cards here when ready -->
+
+        </section>
+
+
+        <!-- Contact -->
+        <section class="section contact-section" id="contact">
+
+            <div class="section-heading">
+                <span>07 / CONTACT</span>
+                <h2>Let's connect.</h2>
+            </div>
+
+            <p>
+                I am always interested in connecting with people
+                who share an interest in technology, software
+                development and innovation.
+            </p>
+
+            <a href="mailto:olivierkayijuka727@gmail.com"
+               class="contact-email">
+                olivierkayijuka727@gmail.com ↗
+            </a>
+
+            <div class="social-links">
+                <a href="https://github.com/kayijuka-o"
+                   target="_blank" rel="noopener">GitHub ↗</a>
+
+                <a href="https://www.linkedin.com/in/olivier-kayijuka/"
+                   target="_blank" rel="noopener">LinkedIn ↗</a>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>© 2026 Olivier KAYIJUKA. All rights reserved.</p>
+
+        <a href="#home">Back to top ↑</a>
+
+    </footer>
 
 </body>
 </html>
